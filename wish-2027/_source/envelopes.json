@@ -1,0 +1,24 @@
+{
+  "slots": [
+    "jR9qqkjcZYkcsdZpf4IE1LOKQSkb232dbgKHBq2J3b1KLpLBetgFk0kRoEIsH4KcaOsiiYTzdlkuhBEzZOcdvElUUstO1jWnmVFNBUzjMqLpJm-oB6w1DVh4YwM9AOl2TSBMRZwZGOejaeUFrh8PdP2Hl4_BAgVGjcCcrC-c8nkp65TINqeSwd9pKnOtnDEvXkg0cW_5DUkI54MXZb8C2g9JKyFryMTAqVYpHxR_H8uWb-8tyrl6zNKZuUyl6OmNaxs2ISWHO48usODialOhMy4C3ZgQVPnfH0RPeCSscD8vDgEp6lSYkErghT7x0ymjXQwmrUZ8D7GfnbetklJjRPj1MbiAeyq7tdkjKMAVEcC4mwaGt6iWCMhQJwTtSEkrG6q4oF_aLH7iDHLBn-4xks7SW17w",
+    "HK94vf5fyFJS57rGHOC-U4v-dnt3zQ9zUZ8ghLMHaRNhloJfF5lty5bTj6AHEKByErtnJqloczS1VMF_5s_b2FpDM-I7hUIqusxmgRIwXJDdpQWa7AVNtAt-0OTBk9PJrI-eVHx4UxVql5-qAtWuvZ802_zLcIWJlIhq_oIkxZGP6Zfx2_uOwHxZUiBze9--R4JePGIre392SZFUoCNKdVE7wbx3sR4IprgT0cpJKOAQmwM0_HZweD0QMFDFXpJ2MpwNyvF8XY2zawxNpIIiJavZXyE7O-BgVrO-ksOJxCb9R2NjyhFJudoczgkgQTkjlIqEg8YCFkdeoGCmtXgYfnPb5QDhRYiyO3aEbiaFFNDw5-WIZcjV29-leTlB3-4MT0tzsJ9E3yWyd_nx4uuvnvuIJiMGAA"
+  ],
+  "verify": {
+    "bear": {
+      "key_ops": ["verify"],
+      "ext": true,
+      "kty": "EC",
+      "x": "f3KXbJi_vJKDHULC7VJ3kyZlsjkP3pbxHLIFjSf5S6o",
+      "y": "wg0Rp4h-5kcL0lOxWTuCT-KM1eaERSyWYhgFWKk5TSw",
+      "crv": "P-256"
+    },
+    "bunny": {
+      "key_ops": ["verify"],
+      "ext": true,
+      "kty": "EC",
+      "x": "T5-PN6aQD7b4Uv5lxW_cPCwx_vFi5W20BgMLAiEL59E",
+      "y": "BTAA3Fy9GupvoW8PCapalFxFWAiVcCHd4Jw8EBdTCQo",
+      "crv": "P-256"
+    }
+  }
+}

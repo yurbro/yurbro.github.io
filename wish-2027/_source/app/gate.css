@@ -1,0 +1,373 @@
+[hidden] {
+  display: none !important;
+}
+.gate {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(20px, 4vh, 60px) 5%;
+  background-image:
+    radial-gradient(ellipse 62% 70% at 8% 0%, #fee2e09e, transparent), radial-gradient(ellipse 62% 70% at 97% 97%, #ffebc1a1, transparent);
+}
+.envelope {
+  background: #fffdf8;
+  box-shadow:
+    0 19px 56px #99552e1a,
+    0 5px 0 #f6e2cf,
+    0 0 0 1px #efd9c9;
+  width: min(100%, 510px);
+  overflow: hidden;
+  border-radius: 30px;
+  animation: appear 0.5s ease both;
+  position: relative;
+}
+.painting {
+  position: relative;
+  background: #ffe5d3;
+  aspect-ratio: 2.36;
+  overflow: hidden;
+  border-bottom: 1px solid #f1dac9;
+}
+.painting img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 54% 42%;
+  display: block;
+}
+.paper-label {
+  position: absolute;
+  top: 17%;
+  left: 4%;
+  font:
+    700 clamp(1.2rem, 4vw, 2rem) / 1 Pen,
+    cursive;
+  transform: rotate(-9deg);
+  color: #9d503f;
+}
+.paper-label svg {
+  color: #e7656c;
+  transform: rotate(15deg);
+  width: 0.55em;
+  vertical-align: baseline;
+}
+.gatebody {
+  padding: 27px 10% 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.mini {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 0.83rem;
+  color: #9b6956;
+  letter-spacing: 0.08em;
+}
+.mini-line {
+  flex: 1;
+  border-bottom: 1.5px dashed #edd4c3;
+  margin: 0 9px;
+}
+.gate h1 {
+  font: clamp(2.22rem, 7.8vw, 2.95rem) / 1.2 var(--hand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15em;
+  color: #613b2f;
+  -webkit-text-stroke: 1px;
+  margin-top: 12px;
+}
+.gate h1 em {
+  font:
+    700 1.27em/1 Pen,
+    cursive;
+  color: #eb6970;
+  transform: rotate(-4deg);
+  display: inline-block;
+  position: relative;
+}
+.gate h1 em:after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 1%;
+  width: 100%;
+  height: 5px;
+  border-top: 3px solid #ed7a7b;
+  border-radius: 50%;
+}
+.gate h1 svg {
+  color: #ef8582;
+  transform: rotate(16deg) translateY(-3px);
+  stroke-width: 2.7;
+  animation: float 3s infinite ease-in-out;
+}
+.gatebody p {
+  text-align: center;
+  margin: 12px 0 23px;
+  font-size: 1rem;
+  color: #795044;
+}
+.key-label {
+  font-size: 0.91rem;
+  font-weight: 650;
+  display: inline-block;
+  margin-bottom: 7px;
+}
+.key-box {
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+  border: 1px solid #ead2bf;
+  background: white;
+  padding: 0 13px;
+  gap: 10px;
+  color: #91614d;
+  box-shadow: inset 0 2px 3px #eee1d663;
+}
+.key-box:focus-within {
+  box-shadow: 0 0 0 3px #ff90841c;
+  border-color: #f3969a;
+}
+.key-box input[type] {
+  min-width: 0;
+  border: 0;
+  background: none;
+  padding: 14px 0;
+  margin: 0;
+  box-shadow: none;
+  outline: none;
+}
+.key-box button {
+  color: #9a7162;
+  min-width: 30px;
+  height: 44px;
+}
+.remember {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.87rem;
+  margin: 12px 0 19px;
+  color: #805e51;
+  cursor: pointer;
+  width: max-content;
+}
+.remember input {
+  width: 16px;
+  height: 16px;
+  accent-color: #eb6d77;
+}
+.gate-error {
+  color: #b52e48;
+  margin-top: 7px;
+  font-size: 0.87rem;
+}
+.gatebody button.primary {
+  min-height: 48px;
+}
+.gatebody button.primary:disabled {
+  opacity: 0.8;
+}
+.gatebody small {
+  text-align: center;
+  display: block;
+  margin-top: 22px;
+  line-height: 1.65;
+  color: #906c5e;
+  font-size: 0.82rem;
+}
+.exchange {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff4ee;
+  border-radius: 25px;
+  color: #ab4a50;
+  min-height: 38px;
+  border: 1px solid #f7d3cb;
+  gap: 7px;
+  padding: 6px 13px;
+  font-weight: 600;
+  font-size: 0.89rem;
+  white-space: nowrap;
+}
+.exchange:hover {
+  background: #ffe4e1;
+}
+.share-intro {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.94rem;
+  line-height: 1.75;
+}
+.share-intro p {
+  color: var(--muted);
+}
+.private-hint {
+  display: flex;
+  gap: 9px;
+  padding: 12px 14px;
+  background: #fff2e5;
+  border-radius: 14px;
+}
+.private-hint svg {
+  margin-top: 3px;
+}
+.send-panel .copied {
+  background: #e9f6e7;
+  font-size: 0.9rem;
+  color: #497144;
+  padding: 10px 14px;
+  border-radius: 14px;
+}
+.send-panel .notice {
+  margin-top: 0;
+}
+.send-panel .soft-link {
+  border: 1px solid #eadbce;
+  padding: 9px;
+}
+.send-panel {
+  gap: 14px;
+}
+@media (max-width: 1090px) and (min-width: 721px) {
+  .personal {
+    gap: 8px;
+  }
+  .personal i {
+    display: none;
+  }
+  .top nav {
+    gap: 0;
+  }
+  .exchange {
+    padding: 5px 9px;
+  }
+  .top nav button {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 961px) and (min-width: 721px) {
+  .exchange span {
+    display: none;
+  }
+  .exchange {
+    width: 35px;
+    min-height: 35px;
+    padding: 0;
+  }
+  .personal .duo > span {
+    width: 34px;
+    height: 34px;
+  }
+  .personal .duo .sticker {
+    width: 28px !important;
+    height: 28px !important;
+  }
+  .personal {
+    gap: 7px;
+  }
+}
+@media (max-width: 720px) {
+  .personal {
+    gap: 6px;
+  }
+  .personal .duo {
+    display: none;
+  }
+  .exchange {
+    padding: 6px 11px;
+    min-height: 34px;
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 540px) {
+  .gate {
+    padding: 16px 5%;
+  }
+  .gatebody {
+    padding: 22px 7%;
+  }
+  .gatebody p {
+    font-size: 0.93rem;
+    margin-bottom: 18px;
+  }
+  .gatebody small {
+    font-size: 0.8rem;
+    margin-top: 19px;
+  }
+  .painting {
+    aspect-ratio: 2.05;
+  }
+  .painting img {
+    object-position: 62% 45%;
+  }
+  .paper-label {
+    font-size: 1.23rem;
+    left: 3%;
+    top: 13%;
+  }
+  .gate h1 {
+    margin-top: 10px;
+  }
+  .mini {
+    font-size: 0.81rem;
+  }
+  .envelope {
+    border-radius: 23px;
+  }
+  .key-box {
+    padding: 0 10px;
+    gap: 7px;
+  }
+  .gatebody .remember {
+    margin: 12px 0 17px;
+  }
+  .gatebody button.primary {
+    min-height: 44px;
+  }
+}
+@media (max-width: 355px) {
+  .top .logo {
+    font-size: 1.22rem;
+    gap: 4px;
+  }
+  .exchange {
+    padding: 4px 9px;
+    font-size: 0.8rem;
+  }
+  .paper-label {
+    left: 3%;
+    font-size: 1rem;
+  }
+  .gatebody > p {
+    font-size: 0.85rem;
+  }
+}
+
+.gate .remember input[type="checkbox"] {
+  appearance: auto;
+  margin: 0;
+  padding: 0;
+  width: 17px;
+  height: 17px;
+  box-shadow: none;
+  cursor: pointer;
+}
+.send-panel .selectText {
+  align-self: center;
+  font-size: 0.87rem;
+  color: #975640;
+  min-height: 32px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
