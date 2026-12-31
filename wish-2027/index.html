@@ -31,7 +31,10 @@ private_url: https://wish-2027.yurbro.chatgpt.site/
         color: #ed6978;
         font-size: 2.5rem;
       }
-      a {
+      button {
+        border: none;
+        font: inherit;
+        cursor: pointer;
         display: inline-block;
         background: #ffe4e3;
         color: #993c48;
@@ -45,7 +48,7 @@ private_url: https://wish-2027.yurbro.chatgpt.site/
     <main>
       <b aria-hidden="true">♡</b>
       <p>正在打开私密页面…</p>
-      <a href="{{ page.private_url }}" rel="noreferrer">继续访问</a>
+      <button type="button" data-destination="{{ page.private_url }}" onclick="window.location.replace(this.dataset.destination)">继续访问</button>
     </main>
   </body>
 </html>
